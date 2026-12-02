@@ -1,3 +1,6 @@
+[![Package Version](https://img.shields.io/hexpm/v/stk500)](https://hex.pm/packages/stk500)
+[![Hex Docs](https://img.shields.io/badge/hex-docs)](https://hexdocs.pm/stk500/)
+
 stk500 is an Erlang implementation of enough of the STK500 protocol to
 talk to an Arduino.
 
